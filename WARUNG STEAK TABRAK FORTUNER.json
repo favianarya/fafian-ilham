@@ -1,0 +1,68 @@
+{
+    "menu" : [
+        {
+            "kategori": "steak daging",
+            "nama": "steak daging",
+            "deskripsi": "enak tau",
+            "harga":60.000,
+            "gambar": "steak_daging.JPG"
+        },
+        {
+            "kategori": "sate ayam",
+            "nama": "sateyam",
+            "deskripsi":"sateyam enak,murah,lezat",
+            "harga":10.000,
+            "gambar": "sate ayam.JPG"
+        },
+        {
+            "kategori": "ayam richisss",
+            "nama": "ayam richisss",
+            "deskripsi": "josss,enak,hott",
+            "harga":75.000,
+            "gambar": "ayam richiss.JPG"
+        },
+        {
+            "kategori": "cappucino",
+            "nama": "cappucino",
+            "deskripsi": "menyegarkan tengorokan",
+            "harga":20.000,
+            "gambar": "cappucino.PNG"
+        
+        }, 
+        {
+            "kategori": "americano",
+            "nama": "americano",
+            "deskripsi": "terbuat dari kopi pilihan",
+            "harga": 35.000,
+            "gambar": "americano.PNG"
+        },
+        {
+            "kategori": "SEBLAK",
+            "nama": "SEBLAK",
+            "deskripsi": "Seblak pedas gurih toping banyak ",
+            "harga": 15.000,
+            "gambar": "ci.PNG"
+        },
+        {   "kategori": "Ayam bakar satu ekor",
+            "nama": "Ayam bakar",
+            "deskripsi": "Ayam yang juecy dan bumbunya meresap",
+            "harga": 60.000,
+            "gambar": "lol.PNG"
+        },
+        {   "kategori": "Es Coconat",
+            "nama": "es coconat",
+            "deskripsi": "Menyegarkan di cuaca yg panas",
+            "harga":10.000,
+            "gambar": "kon.PNG"
+        },
+        { 
+            "kategori": "Pepes",
+            "nama": "Pepes Ikan Guramih 1kg",
+            "deskripsi": "Gurih Dagingnyan lembut",
+            "harga":75.000,
+            "gambar": "tem.PNG"
+        }
+    ]
+    }
+
+
